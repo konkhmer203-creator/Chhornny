@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Company Services</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f2f5;
+      color: #333;
+    }
+
+    header {
+      background-color: #0073e6;
+      color: white;
+      padding: 80px 20px 50px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    nav {
+      background-color: #005bb5;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: white;
+      margin: 0 25px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      text-decoration: underline;
+      color: #ffdd57;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 60px 30px;
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    section h2 {
+      color: #0073e6;
+      margin-bottom: 25px;
+      font-size: 32px;
+    }
+    section p {
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .service-card {
+      background-color: #f9f9f9;
+      border-radius: 12px;
+      padding: 25px;
+      margin: 20px auto;
+      max-width: 550px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+    .service-card h3 {
+      color: #005bb5;
+      margin-bottom: 15px;
+      font-size: 22px;
+    }
+    .service-card p {
+      margin: 0;
+    }
+
+    form input, form textarea {
+      padding: 12px;
+      width: 80%;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: border-color 0.3s;
+    }
+    form input:focus, form textarea:focus {
+      border-color: #0073e6;
+      outline: none;
+    }
+    form button {
+      padding: 12px 25px;
+      background-color: #0073e6;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    form button:hover {
+      background-color: #005bb5;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+      nav a {
+        margin: 10px 0;
+      }
+      section, .service-card {
+        padding: 40px 15px;
+      }
+      form input, form textarea {
+        width: 95%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Your Company Name</h1>
+  <p>Professional Services for Your Business</p>
+</header>
+
+<nav>
+  <a href="#tax">Tax Services</a>
+  <a href="#hr">HR & Recruitment</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="tax">
+  <h2>Tax Services for Foreign Companies</h2>
+  <div class="service-card">
+    <h3>Tax Declaration & Filing</h3>
+    <p>We provide professional tax declaration and filing services for foreign companies in Cambodia.  
+       Our experts ensure full compliance with local regulations, accurate reporting, and peace of mind for your business.</p>
+  </div>
+</section>
+
+<section id="hr">
+  <h2>HR & Recruitment Services</h2>
+  <div class="service-card">
+    <h3>Recruitment & HR Management</h3>
+    <p>Our HR services help companies recruit top talent, manage employee records efficiently, and streamline HR processes  
+       to improve productivity and growth.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: info@yourcompany.com</p>
+  <p>Phone: +855 12 345 678</p>
+  <p>Address: Phnom Penh, Cambodia</p>
+  <form action="#" method="post">
+    <input type="text" name="name" placeholder="Your Name" required><br>
+    <input type="email" name="email" placeholder="Your Email" required><br>
+    <textarea name="message" placeholder="Your Message" required></textarea><br>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 Your Company Name. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
